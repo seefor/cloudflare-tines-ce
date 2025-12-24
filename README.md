@@ -34,7 +34,7 @@ Your Home Lab (192.168.0.100:8006)
 
 ```bash
 # 1. Clone this repository
-git clone https://github.com/YOUR_USERNAME/proxmox-cloudflare-tunnel.git
+git clone https://github.com/seefor/proxmox-cloudflare-tunnel.git
 cd proxmox-cloudflare-tunnel
 
 # 2. Install cloudflared
